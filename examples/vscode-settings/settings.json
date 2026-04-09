@@ -1,0 +1,40 @@
+{
+  "// File discovery": "",
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true
+  },
+  "chat.promptFilesLocations": {
+    ".github/prompts": true
+  },
+  "chat.agentFilesLocations": {
+    ".github/agents": true
+  },
+
+  "// Instruction behavior": "",
+  "chat.includeApplyingInstructions": true,
+  "chat.includeReferencedInstructions": true,
+  "chat.useCustomizationsInParentRepositories": true,
+  "chat.useAgentsMdFile": true,
+
+  "// Task-specific instructions": "",
+  "github.copilot.chat.reviewSelection.instructions": [
+    { "file": "docs/review-checklist.md" }
+  ],
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    { "text": "Use Conventional Commits: type(scope): description" },
+    { "text": "Reference issue number from branch name if present" }
+  ],
+  "github.copilot.chat.pullRequestDescriptionGeneration.instructions": [
+    { "file": ".github/PULL_REQUEST_TEMPLATE.md" },
+    { "text": "Include a 'Testing' section with manual verification steps" }
+  ],
+
+  "// Disable Copilot for sensitive file types": "",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "scminput": false,
+    "yaml": true,
+    "markdown": true
+  }
+}
